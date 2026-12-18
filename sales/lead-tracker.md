@@ -188,3 +188,18 @@ Stillfield 样品：`sales/samples/stillfield-faq-sample.md`；草稿：`sales/s
 研究：`research/new-us-storage-prospects-2026-12-18.md`
 ZenStorage：`sales/samples/zenstorage-faq-sample.md`；`sales/zenstorage-outreach-draft.md`
 Kinfold：`sales/samples/kinfold-faq-sample.md`；`sales/kinfold-outreach-draft.md`
+
+
+## 2026-12-18 — 第八批潜客筛选（YouqiHome / NestraVale / Mosiko）
+
+| 客户 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| YouqiHome | service@youqihome.com；+1 740-656-0408 | B+ 候选；已准备 FAQ 问题框架及联系草稿；未联系 | 补核 3–5 个在售 SKU、退货地址与跨境配送政策 | 官网自述运营主体为金华市佑企家居用品有限公司；SKU 参数与政策仍需逐页核验 |
+| NestraVale Home | support@nestravale.com | B 观察候选；未制作样品 | 独立核验 NEST & THREAD LLC 登记及 SKU 参数 | 官网自述运营主体和地址，团队规模、库存、客服量未知 |
+| Mosiko LLC | SCOTT@mosikomosikollc.com；3412447367 | C+/暂缓 | 先确认是否为真实独立品牌及售后政策 | 网站目录式呈现，品牌/渠道/退货信息不完整 |
+
+研究文件：`research/eighth-batch-prospects-nestravale-youqihome-mosiko-2026-12-18.md`
+YouqiHome 样品框架：`sales/samples/youqihome-faq-sample.md`
+YouqiHome 草稿：`sales/youqihome-outreach-draft.md`
+
+本批仅研究和准备内部材料；未联系、未提交表单、未报价。
