@@ -145,3 +145,18 @@ Shelf & Oak 样品：`sales/samples/shelf-and-oak-faq-sample.md`
 Shelf & Oak 草稿：`sales/shelf-and-oak-outreach-draft.md`
 
 本轮只准备资料，未发送邮件、未提交表单、未报价、未产生费用。
+
+
+## 2026-12-18 — 广撒网新增候选批次
+
+| 客户 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| ZenStorage | contact@zenstorage.com；https://zenstorage.com/pages/contact | A- 候选；3 条独立 FAQ 样品与首封邮件草稿已准备；未联系 | 内部审阅；用户明确批准后才可发送 | 官网自称 small team，公开承接 business inquiries；已有 FAQ，增量价值/真实客服量/付费意愿待验证 |
+| HETYO | support@hetyo.com；https://www.hetyo.com/ | B 候选；3 条独立 FAQ 样品与首封邮件草稿已准备；未联系 | 先核验经营主体、客服团队及政策细节；获批后才可发送 | 官网有 48 个商品；品牌主体、团队规模、客服量及付费意愿未独立核实 |
+| Get Organize | kenvu.604@gmail.com；https://getorganize.myshopify.com/pages/about-us | 排除/观察；未制作销售样品 | 等待正式上架可售 SKU、替换 Help 页占位内容后再评估 | 多个商品 $0、Sold out、pre-launch；客服 Help 页有未替换占位邮箱 |
+
+研究文件：`research/broad-prospect-batch-zenstorage-hetyo-getorganize-2026-12-18.md`
+ZenStorage 样品：`sales/samples/zenstorage-faq-sample.md`；草稿：`sales/zenstorage-outreach-draft.md`
+HETYO 样品：`sales/samples/hetyo-faq-sample.md`；草稿：`sales/hetyo-outreach-draft.md`
+
+本批仅新增研究、样品与草稿；未发邮件、未提交表单、未报价、未产生费用。
