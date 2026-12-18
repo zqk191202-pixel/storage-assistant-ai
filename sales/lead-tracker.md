@@ -131,3 +131,17 @@
 - 内容：服务范围、三类真实商品页面样例、试点流程、商家审核点与数据安全边界。
 - 使用方式：仅作为内部演示材料；对外发送前仍需用户明确批准具体商家与渠道。未包含未经验证的价格或效果承诺。
 - 本次未联系任何商家，未产生费用。
+
+
+## 2026-12-18 — 新一轮候选核验：Shelf & Oak / Stowvera
+
+| 客户 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| Shelf & Oak | shelfandoak@gmail.com；https://ayu7a5-rt.myshopify.com/pages/contact | 低优先级候选；3 条独立 FAQ 样稿与首封邮件草稿已准备；未联系 | 先内部审阅；只有用户明确批准后才可发送 | 个人经营者自述；Shopify 默认子域名；供应商直发且多数海外仓；店铺活跃度/客服量/付费意愿未核实；改变主意不接受退货 |
+| Stowvera | 官网电话 (407) 706-7125；联系页邮箱在搜索结果中脱敏 | 观察名单；未制作样品、未联系 | 先独立核实经营主体和可用邮箱 | 邮箱无法可靠抄录；官网已有 FAQ 覆盖不少问题；团队规模和真实客服需求未知 |
+
+研究文件：`research/new-prospects-shelf-oak-stowvera-2026-12-18.md`  
+Shelf & Oak 样品：`sales/samples/shelf-and-oak-faq-sample.md`  
+Shelf & Oak 草稿：`sales/shelf-and-oak-outreach-draft.md`
+
+本轮只准备资料，未发送邮件、未提交表单、未报价、未产生费用。
