@@ -9,6 +9,9 @@
 | HANZEN Home | 家居收纳供应商/品牌 | yaolizhu@hanzenhome.com | 已研究；草稿已准备；未联系 | 评估是否有重复海外询盘问题 | MOQ/定制条件存在页面差异 |
 | Fullbless | 家居收纳 sourcing | 官网联系页 | 已研究；草稿已准备；未联系 | 聚焦多语言 B2B 询盘 FAQ | 更像供应链服务商，不是小型零售店 |
 | TOBNIY | 家居电商 | service@tobniy.com | 已研究；草稿已准备；未联系 | 核验商品 SKU、政策页及客服入口 | 目前业务规模/咨询量未知 |
+| First Tidy Home | 美国本土家居收纳小店 | hello@firsttidyhome.com | 已完成 3 条英文 FAQ 样品；未联系 | 复核官网政策后，获批再发送小样 | 官网自述小型商店；客服量/采购意愿未知 |
+| For Tiny Pets | 美国小型宠物用品品牌 | contact@tinyforpets.com | 已初步研究；未做样品 | 补核 SKU 尺寸、材质和退货细则 | 不要在商品信息不足时制作产品适配建议 |
+| Shelf & Stow | 美国收纳用品零售商 | support@shelfandstow.com | 已初步研究；未做样品 | 评估供应商直发与退货 FAQ 是否有价值 | 2026 年新开店，经营规模和客服需求未知 |
 
 ## 状态定义
 
