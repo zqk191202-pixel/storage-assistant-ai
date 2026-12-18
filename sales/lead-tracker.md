@@ -174,3 +174,17 @@ Luna 样品：`sales/samples/luna-select-market-faq-sample.md`；草稿：`sales
 Stillfield 样品：`sales/samples/stillfield-faq-sample.md`；草稿：`sales/stillfield-outreach-draft.md`
 
 本批只完成研究、样品和草稿；两家均未联系，未提交表单、未报价、未产生费用。
+
+
+## 2026-12-18 — 本轮补充核验与收件箱监测
+
+- ZenStorage：本轮补充核验 SKU 26L/38L/54L 带盖收纳箱、公开客服邮箱、FAQ 与配送政策；3 条独立 FAQ 和未发送草稿已准备。若前文已有 ZenStorage 条目，以本次核验信息补充，不重复计数。
+- Kinfold：新增谨慎候选；官网列出 66L/26L/30L 折叠收纳产品与 hello@kinfoldhome.com；3 条独立 FAQ 和未发送草稿已准备。完整运输/退货政策和经营主体关系尚未独立核实，暂列低优先级。
+- 恒春线程 `1a288c8b7edca2ee`：截至本次检查只有 1 封 SENT 邮件，无商家新回复。
+- First Tidy Home：相关线程只有 1 封 SENT 邮件，无新回复；不得跟进。
+- Shelf & Stow：未找到往来线程；仍未联系。
+- 本轮未发送邮件、未提交表单、未报价、未产生费用。
+
+研究：`research/new-us-storage-prospects-2026-12-18.md`
+ZenStorage：`sales/samples/zenstorage-faq-sample.md`；`sales/zenstorage-outreach-draft.md`
+Kinfold：`sales/samples/kinfold-faq-sample.md`；`sales/kinfold-outreach-draft.md`
