@@ -74,3 +74,19 @@
 
 ### 核验限制
 两家官网均自述运营主体成立于 2026 年；官网公开资料不等于独立确认公司登记、实际团队规模、采购意愿或决策人身份。政策和 SKU 信息可能变更，正式样品必须由商家审核。以上两家均未联系，所有邮件均为内部草稿。
+
+## 2026-12-18 — 第六批新增潜客
+
+| 客户 | 方向 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|---|
+| Bundle and Crate | 美国收纳/布艺收纳 DTC | 官网 Contact Us 表单；returns@bundleandcrate.com 仅用于退货 | 已核验官网 SKU 与 FAQ；3 条独立 FAQ 样品及邮件草稿已准备；未联系 | 先确认适合业务沟通的联系渠道，再决定是否外联 | 不应把退货邮箱用于销售；公司登记/规模未独立核实 |
+| SortJoy | 美国收纳箱/标签 DTC | hello@sortjoy.com；官网 Contact Us 表单 | 已核验官网 SKU、联系页、配送/退货政策；3 条独立 FAQ 样品及邮件草稿已准备；未联系 | 核实配送时间口径并取得明确外联批准 | 官网不同页面对配送时效有 4–7 天与 2–7 天两种表述；需商家确认 |
+
+### 本批资料链接
+- Research: `research/sixth-batch-prospects-2026-12-18.md`
+- Bundle and Crate sample: `sales/samples/bundle-and-crate-faq-sample.md`
+- Bundle and Crate outreach draft: `sales/bundle-and-crate-outreach-draft.md`
+- SortJoy sample: `sales/samples/sortjoy-faq-sample.md`
+- SortJoy outreach draft: `sales/sortjoy-outreach-draft.md`
+
+两家均未联系；FAQ 仅为独立样品，须品牌审核后方可用于真实客服。
