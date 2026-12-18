@@ -11,7 +11,7 @@
 | TOBNIY | 家居电商 | service@tobniy.com | 已研究；草稿已准备；未联系 | 核验商品 SKU、政策页及客服入口 | 目前业务规模/咨询量未知 |
 | First Tidy Home | 美国本土家居收纳小店 | hello@firsttidyhome.com | 2026-12-18 已发送首次询问信；等待回复 | 暂不跟进；如对方愿意查看，再发送 3 条 FAQ 样品并了解实际需求 | 未附演示站；未接入客户数据；对方需求/采购意愿未知 |
 | For Tiny Pets | 美国小型宠物用品品牌 | contact@tinyforpets.com | 已初步研究；未做样品 | 补核 SKU 尺寸、材质和退货细则 | 不要在商品信息不足时制作产品适配建议 |
-| Shelf & Stow | 美国收纳用品零售商 | support@shelfandstow.com | 已初步研究；未做样品 | 评估供应商直发与退货 FAQ 是否有价值 | 2026 年新开店，经营规模和客服需求未知 |
+| Shelf & Stow | 美国收纳用品零售商 | support@shelfandstow.com | 已完成 3 条独立 FAQ 样品与首封邮件草稿；未联系 | 等待负责人明确批准后再发送；先聚焦配送/拆包/退货 FAQ | 供应商直发；SKU 尺寸与安装信息需逐项核验；需求/采购意愿未知 |
 
 ## 状态定义
 
