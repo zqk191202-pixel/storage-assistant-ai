@@ -56,3 +56,21 @@
 - 反对意见：
 - 下一步：
 - 是否涉及客户数据/系统接入（默认否）：
+
+
+## 2026-12-18 — 第五批新增潜客
+
+| 客户 | 方向 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|---|
+| KNIT KITE HOME | 美国 closet / laundry / home organization DTC | support@knitkitehome.com | 已核验官网、14 个 SKU 集合页、客服及 FAQ/退货政策；3 条独立 FAQ 与首封邮件草稿已准备；未联系 | 先核验公司/经营主体与客服身份；获批后才可发送 | 网站自述成立于 2026 年；外部独立信誉和实际团队规模未核实 |
+| SUNORIVA HOME | 美国 home / patio / garden storage DTC | support@sunorivahome.com | 已核验官网、多个家居/庭院 SKU、客服、FAQ/配送/退货政策；3 条独立 FAQ 与首封邮件草稿已准备；未联系 | 先核验公司/经营主体与客服身份；获批后才可发送 | 品类较宽；样品仅覆盖通用配送/退货，不涉及户外承重或安全建议 |
+
+### 本批资料链接
+- Research: `research/fifth-batch-prospects-2026-12-18.md`
+- KNIT KITE HOME sample: `sales/samples/knit-kite-home-faq-sample.md`
+- KNIT KITE HOME outreach draft: `sales/knit-kite-home-outreach-draft.md`
+- SUNORIVA HOME sample: `sales/samples/sunoriva-home-faq-sample.md`
+- SUNORIVA HOME outreach draft: `sales/sunoriva-home-outreach-draft.md`
+
+### 核验限制
+两家官网均自述运营主体成立于 2026 年；官网公开资料不等于独立确认公司登记、实际团队规模、采购意愿或决策人身份。政策和 SKU 信息可能变更，正式样品必须由商家审核。以上两家均未联系，所有邮件均为内部草稿。
