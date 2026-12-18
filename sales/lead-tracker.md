@@ -160,3 +160,17 @@ ZenStorage 样品：`sales/samples/zenstorage-faq-sample.md`；草稿：`sales/z
 HETYO 样品：`sales/samples/hetyo-faq-sample.md`；草稿：`sales/hetyo-outreach-draft.md`
 
 本批仅新增研究、样品与草稿；未发邮件、未提交表单、未报价、未产生费用。
+
+
+## 2026-12-18 — 第七批美中双市场新增潜客
+
+| 客户 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| Luna Select Market | support@lunaselectmarket.com；(213) 267-3552 | A-/B+ 候选；3 条独立 FAQ 样品与首封邮件草稿已准备；未联系 | 内部审核；用户明确批准后才可发送 | 约 60 款家居收纳商品；经营主体/团队规模未独立核实；尺寸、承重需逐 SKU 核验 |
+| Stillfield | info@shopstillfield.com；+1 913-353-6128 | B+ 候选；3 条独立 FAQ 样品与首封邮件草稿已准备；未联系 | 内部审核；用户明确批准后才可发送 | 家居办公收纳垂直店；团队规模、订单量和付费意愿未独立核实 |
+
+研究文件：`research/seventh-batch-prospects-luna-stillfield-2026-12-18.md`
+Luna 样品：`sales/samples/luna-select-market-faq-sample.md`；草稿：`sales/luna-select-market-outreach-draft.md`
+Stillfield 样品：`sales/samples/stillfield-faq-sample.md`；草稿：`sales/stillfield-outreach-draft.md`
+
+本批只完成研究、样品和草稿；两家均未联系，未提交表单、未报价、未产生费用。
