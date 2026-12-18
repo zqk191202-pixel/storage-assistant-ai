@@ -203,3 +203,17 @@ YouqiHome 样品框架：`sales/samples/youqihome-faq-sample.md`
 YouqiHome 草稿：`sales/youqihome-outreach-draft.md`
 
 本批仅研究和准备内部材料；未联系、未提交表单、未报价。
+
+
+## 2026-12-18 — 中国收纳工厂 B2B 询盘 AI 样品套件
+
+已新增内部演示目录：`sales/b2b-factory-demo/`
+
+- `README.md`：套件说明、定制步骤、工厂资料清单和安全边界。
+- `knowledge_base_faq_bilingual.md`：20 条中英双语 FAQ，覆盖 MOQ、OEM/ODM、打样、交期、报价资料、付款、认证和出口文件。
+- `system_prompt_bilingual.md`：双语系统提示词，含询盘收集、禁止编造、转人工和询盘摘要。
+- `reply_templates_bilingual.md`：12 条双语快捷回复。
+- `test_cases_bilingual.md`：14 个测试用例及评分标准。
+- `sales_one_pager.md`：面向工厂负责人介绍样品价值与试点方式。
+
+状态：独立演示模板，尚未绑定任何真实工厂政策或 SKU。所有 MOQ、价格、费用、交期、认证和付款信息均须工厂审核。未发送给任何客户，未联系工厂，未报价。
