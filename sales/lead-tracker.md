@@ -107,3 +107,13 @@
 | CASEGRACE / 卡瑟格 | xinshang1@aliyun.com；18025538217；官方客服企微 | 已初筛；未联系 | 制作首饰盒尺寸/格位/护理 FAQ | 品牌规模和采购决策链需核验 |
 
 研究文件：`research/china-home-storage-10-prospects-2026-12-18.md`。以上均未联系；公开联系渠道不代表客户同意接收推广或有付费意向。
+
+## 2026-12-18 — 中国市场前三家 FAQ 样品已准备
+
+| 客户 | 当前状态 | 已准备材料 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| 义乌市恒春日用百货有限公司 | 3 条 FAQ 样稿及中文首封联系草稿已入库；未联系 | `sales/samples/hengchun-faq-sample.md`；`sales/hengchun-outreach-draft.md` | 仅在明确批准后，核验收件渠道并发送 | 尺寸、材质、承重、安装及极速退款条件待商家确认 |
+| 井盒日用品收纳工厂店 | 3 条 FAQ 样稿及中文首封联系草稿已入库；未联系 | `sales/samples/jinghe-faq-sample.md`；`sales/jinghe-outreach-draft.md` | 仅在明确批准后，核验联系渠道并发送 | 单款商品 1 个起购不能泛化到全店；定制 MOQ/交期待确认 |
+| 义乌妈咪很忙家居用品有限公司 | 3 条 FAQ 样稿及中文首封联系草稿已入库；未联系 | `sales/samples/busymom-faq-sample.md`；`sales/busymom-outreach-draft.md` | 仅在明确批准后，核验业务邮箱并发送 | 不同 SKU 起订量不同；食品接触/耐温/微波适用性待确认 |
+
+以上样稿仅使用公开商铺信息；没有接入后台、订单、买家资料或聊天记录。所有未知参数与政策均标为待商家确认。三家均未发送任何消息。
