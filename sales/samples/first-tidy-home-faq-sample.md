@@ -16,7 +16,7 @@
 
 ## 3. Can I return an item if I change my mind?
 
-**Draft answer:** Most unused items in their original packaging may be returned within 30 days of delivery. Please contact the store first for return instructions. The buyer generally pays return shipping for a change-of-mind return. Made-to-order totes have different return conditions and are listed as returnable for defects or misprints.
+**Draft answer:** Most unused items in their original packaging may be returned within 30 days of delivery. Please contact the store first for return instructions. The buyer pays return shipping for a change-of-mind return. If an item arrives damaged, defective, or incorrect, contact the store within 7 days with a photo; the store says it will arrange a free replacement or full refund. Made-to-order totes are returnable only for defects or misprints.
 
 **Source to verify:** https://firsttidyhome.com/
 
@@ -25,7 +25,7 @@
 - [ ] 当前 $8 运费与 $70 免邮门槛仍有效
 - [ ] 帆布托特包单独运费和免邮例外仍有效
 - [ ] 处理/运输时效仍有效
-- [ ] 30 天退货期限与商品例外仍有效
+- [ ] 30 天退货期限、退货运费、瑕疵商品 7 天报告期限与商品例外仍有效
 - [ ] 是否允许将上述 FAQ 用于演示
 - [ ] 希望使用的品牌语气、客服邮箱与人工转接方式
 
