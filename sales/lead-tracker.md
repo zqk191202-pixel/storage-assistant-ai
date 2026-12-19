@@ -217,3 +217,19 @@ YouqiHome 草稿：`sales/youqihome-outreach-draft.md`
 - `sales_one_pager.md`：面向工厂负责人介绍样品价值与试点方式。
 
 状态：独立演示模板，尚未绑定任何真实工厂政策或 SKU。所有 MOQ、价格、费用、交期、认证和付款信息均须工厂审核。未发送给任何客户，未联系工厂，未报价。
+
+
+## 2026-12-19 — 新增美国收纳电商候选
+
+| 客户 | 公开联系入口 | 核验结果 | 当前状态 | 下一步 / 风险 |
+|---|---|---|---|---|
+| NEATLOOM HOME | support@neatloomhome.com；+1 570-504-4623 | 官网列出 PackLoom Compression Cube Set 等 SKU、联系页及配送/退货政策；官网自述运营主体 GARB GLOW LLC | 3 条独立 FAQ 与首封邮件草稿已准备；未联系 | 可作为优先样品候选；主体成立于 2026 年，尚未独立核验 LLC 登记、团队规模或付费意向 |
+| Shelf & Oak | shelfandoak@gmail.com | 官网自述由 South Carolina 个体经营者经营；有竹制鞋架 SKU、配送/退款政策和联系页 | 3 条独立 FAQ 与首封邮件草稿已准备；未联系 | 谨慎候选；店铺仍使用随机 Shopify 子域名，须先核验正式域名和经营身份 |
+
+研究：`research/new-us-prospects-2026-12-19.md`。样品：`sales/samples/neatloomhome-faq-sample.md`、`sales/samples/shelf-and-oak-faq-sample.md`。草稿：`sales/neatloomhome-outreach-draft.md`、`sales/shelf-and-oak-outreach-draft.md`。
+
+### 邮件监测（本轮）
+- 恒春指定线程 `1a288c8b7edca2ee`：仅 1 封来自发件账户 `zqk191202@gmail.com` 的 SENT 邮件，无商家回复。
+- First Tidy Home：仅原始 SENT 邮件，无新回复；继续等待，不跟进。
+- Shelf & Stow：未找到双方往来邮件；仍未联系。
+- 本轮未发送任何邮件/表单/私信，未报价、未处理订单或买家数据，未产生费用。
