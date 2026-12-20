@@ -233,3 +233,22 @@ YouqiHome 草稿：`sales/youqihome-outreach-draft.md`
 - First Tidy Home：仅原始 SENT 邮件，无新回复；继续等待，不跟进。
 - Shelf & Stow：未找到双方往来邮件；仍未联系。
 - 本轮未发送任何邮件/表单/私信，未报价、未处理订单或买家数据，未产生费用。
+
+
+## 2026-12-20 — 新增美国候选与邮件监测
+
+| 客户 | 公开联系入口 | 当前状态 | 下一步 | 风险/备注 |
+|---|---|---|---|---|
+| BranchLoom Home | support@branchloomhome.com；+1 509 680 2535 | 官网、3 个 SKU、客服与政策页已核验；3 条独立 FAQ 与首封草稿已准备；未联系 | 内部审阅；须用户明确批准后才能发送 | 官网自述由 BRANCHIO LLC 运营；登记、团队规模、客服量和付费意愿未独立核实 |
+| Orderly | support@orderlystorage.com；+1 929 553 9508 | 新增观察名单；未制作样品、未联系 | 暂缓，先核对配送与退货政策冲突 | 首页、运输政策和退货政策需进一步确认一致性，不宜现阶段对外使用 |
+| Best Kept Organizer | info@bestkeptorganizer.com；+1-800-344-5716 | 已评估并筛除 | 不跟进 | 产品目录偏多品牌零售/ArtBin 目录，不符合优先小型单品牌 DTC 画像 |
+
+研究：`research/new-us-storage-prospects-2026-12-20.md`  
+BranchLoom FAQ：`sales/samples/branchloomhome-faq-sample.md`  
+BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
+
+### 邮件监测记录（2026-12-20）
+- 恒春指定线程 `1a288c8b7edca2ee`：Gmail 全文显示仅 1 封来自发件账户 `zqk191202@gmail.com` 的 SENT 邮件，未见商家新回复。
+- First Tidy Home：线程 `1a2881dfcbe9254c` 仅 1 封来自发件账户的 SENT 邮件，未见商家新回复；继续等待，不跟进。
+- Shelf & Stow：按 `from:support@shelfandstow.com OR to:support@shelfandstow.com` 搜索无结果；仍未联系。
+- 本轮未发送邮件、未回复、未提交联系表单/私信、未报价、未接触买家或订单数据，未产生费用。
