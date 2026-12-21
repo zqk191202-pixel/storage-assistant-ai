@@ -252,3 +252,12 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - First Tidy Home：线程 `1a2881dfcbe9254c` 仅 1 封来自发件账户的 SENT 邮件，未见商家新回复；继续等待，不跟进。
 - Shelf & Stow：按 `from:support@shelfandstow.com OR to:support@shelfandstow.com` 搜索无结果；仍未联系。
 - 本轮未发送邮件、未回复、未提交联系表单/私信、未报价、未接触买家或订单数据，未产生费用。
+
+
+## 2026-12-21 — 自动监测与潜客筛选
+
+- 恒春指定线程 `1a288c8b7edca2ee`：完整线程只有 1 封来自发件账户 `zqk191202@gmail.com` 的已发送邮件；没有来自商家的新回复。
+- First Tidy Home：搜索结果仅有原始已发送询问信（`1a2881dfcbe9254c`，收件人 `hello@firsttidyhome.com`）；无新回复，不跟进。
+- Shelf & Stow：按 `support@shelfandstow.com` 搜索没有匹配往来；仍未联系。
+- 本轮美国候选筛选：NestraVale Home、Magic Home Storage 均未达到 SKU 参数及完整政策可核验标准；未加入正式潜客表、未制作 FAQ/邮件草稿。详情见 `research/us-prospect-screening-2026-12-21.md`。
+- 本轮没有对外发送、回复、提交表单或私信；没有报价、购买、费用或客户数据处理。
