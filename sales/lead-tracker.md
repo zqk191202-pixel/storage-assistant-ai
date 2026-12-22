@@ -261,3 +261,14 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - Shelf & Stow：按 `support@shelfandstow.com` 搜索没有匹配往来；仍未联系。
 - 本轮美国候选筛选：NestraVale Home、Magic Home Storage 均未达到 SKU 参数及完整政策可核验标准；未加入正式潜客表、未制作 FAQ/邮件草稿。详情见 `research/us-prospect-screening-2026-12-21.md`。
 - 本轮没有对外发送、回复、提交表单或私信；没有报价、购买、费用或客户数据处理。
+
+
+## 2026-12-22 — 邮件监测与美国潜客核验
+
+- 恒春指定线程 `1a288c8b7edca2ee`：完整读取后只有 1 封邮件，发件人为 `zqk191202@gmail.com`、标签为 SENT，收件人为 `847043240@qq.com`；无商家回复。
+- First Tidy Home 指定线程 `1a2881dfcbe9254c`：完整读取后只有 1 封来自 `zqk191202@gmail.com` 的 SENT 邮件，收件人为 `hello@firsttidyhome.com`；无商家回复，不跟进。
+- Shelf & Stow：按 `from:support@shelfandstow.com OR to:support@shelfandstow.com` 搜索无结果；仍未联系。
+- 新增 Drawer Essentials（https://draweressentials.com/）：官网公开客服 `hello@draweressentials.com`；已核验 ATLANTA 定制餐具抽屉收纳 SKU、木材信息、尺寸范围和安装说明；独立 FAQ 样品及未发送首封邮件草稿已准备。
+- SpaceAid：因官网目录显示 100+ 商品、多品类和批发入口，且抽屉收纳袋 SKU 当前显示 SOLD OUT，不纳入小型 DTC 合格潜客、不制作外联材料。
+- 资料：`research/us-prospect-screening-2026-12-22.md`；Drawer Essentials 样品 `sales/samples/drawer-essentials-faq-sample.md`；邮件草稿 `sales/drawer-essentials-outreach-draft.md`。
+- 本轮未发送邮件、未回复、未提交表单/私信、未报价、未处理订单或买家数据，未产生费用。
