@@ -272,3 +272,14 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - SpaceAid：因官网目录显示 100+ 商品、多品类和批发入口，且抽屉收纳袋 SKU 当前显示 SOLD OUT，不纳入小型 DTC 合格潜客、不制作外联材料。
 - 资料：`research/us-prospect-screening-2026-12-22.md`；Drawer Essentials 样品 `sales/samples/drawer-essentials-faq-sample.md`；邮件草稿 `sales/drawer-essentials-outreach-draft.md`。
 - 本轮未发送邮件、未回复、未提交表单/私信、未报价、未处理订单或买家数据，未产生费用。
+
+
+## 2026-12-23 — 邮件监测与新增候选
+
+- 恒春线程 `1a288c8b7edca2ee`：完整线程仅 1 封邮件，发件人为 `zqk191202@gmail.com`，收件人为 `847043240@qq.com`，标签 SENT；未见商家回复。
+- First Tidy Home：搜索到线程 `1a2881dfcbe9254c`，仅 1 封来自发件账户的 SENT 邮件；无新回复，不跟进。
+- Shelf & Stow：指定邮箱搜索无匹配往来；仍未联系。
+- 新候选 homesortco.：官网 https://homesortco.com/；公开客服 support@homesortco.com；核验冰箱抽屉收纳 SKU、产品页尺寸/材质/安装提示及 FAQ/退货/配送口径。3 条独立非官方 FAQ 与首封邮件草稿已准备，未联系。
+- homesortco. 风险：运营主体、团队规模、客服量、库存与付费意愿未独立核实；SKU 配送估算为 15–21 天且仅见于冰箱抽屉 SKU 页面；FAQ 已有通用政策内容，需突出 SKU 级信息价值。
+- 本轮未发送邮件、未回复、未提交表单/私信、未报价、未处理客户订单或买家数据，未产生费用。
+- 研究：`research/homesortco-prospect-2026-12-23.md`；样品：`sales/samples/homesortco-faq-sample.md`；草稿：`sales/homesortco-outreach-draft.md`。
