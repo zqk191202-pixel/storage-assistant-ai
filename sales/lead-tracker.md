@@ -283,3 +283,15 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - homesortco. 风险：运营主体、团队规模、客服量、库存与付费意愿未独立核实；SKU 配送估算为 15–21 天且仅见于冰箱抽屉 SKU 页面；FAQ 已有通用政策内容，需突出 SKU 级信息价值。
 - 本轮未发送邮件、未回复、未提交表单/私信、未报价、未处理客户订单或买家数据，未产生费用。
 - 研究：`research/homesortco-prospect-2026-12-23.md`；样品：`sales/samples/homesortco-faq-sample.md`；草稿：`sales/homesortco-outreach-draft.md`。
+
+
+## 2026-12-24 — 自动复核与邮件监测
+
+- 恒春指定线程 1a288c8b7edca2ee：Gmail 完整读取成功，线程只有一封来自 zqk191202@gmail.com 的 SENT 邮件，收件人为 847043240@qq.com；没有商家新回复。
+- First Tidy Home：本轮 Gmail 搜索因 HTTP 429 RATE_LIMITED 失败，不能确认是否有新回复；未跟进。
+- Shelf & Stow：本轮 Gmail 搜索因 HTTP 429 RATE_LIMITED 失败，不能确认是否有新回复；仍未联系。
+- Shelf & Stow 官网于 2026-12-24 复核：当前 FAQ 自述多数订单 3–7 个工作日送达、美国供应商直发、多数未使用商品 30 天退货，改变主意退货扣 $6.95；这些仅为官网当前公开口径，不代表邮件回复。
+- 新潜客筛选：Sesoris 列为观察候选（官网自述 214 个 SKU、12 类、admin@sesoris.com、美国仓发货和 30 天退货；但创立于印尼且团队规模未核实）；DECOMOMO、BINO、Stoneberry、Sterilite、IRIS USA 不符合小型独立 DTC 优先画像或属于较成熟品牌/综合零售。
+- 本轮没有足够可靠的新小型客户达到 FAQ 样品标准，因此没有新增 FAQ 或外联草稿，避免重复制造内容。
+- 研究文件：research/us-prospect-review-2026-12-24.md。
+- 本轮未发送邮件、未回复、未提交表单/WhatsApp/私信、未报价、未购买服务、未处理客户私人或订单数据，未产生费用。
