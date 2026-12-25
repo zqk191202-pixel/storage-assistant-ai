@@ -295,3 +295,15 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - 本轮没有足够可靠的新小型客户达到 FAQ 样品标准，因此没有新增 FAQ 或外联草稿，避免重复制造内容。
 - 研究文件：research/us-prospect-review-2026-12-24.md。
 - 本轮未发送邮件、未回复、未提交表单/WhatsApp/私信、未报价、未购买服务、未处理客户私人或订单数据，未产生费用。
+
+
+## 2026-12-25 — 自动监测与新候选复核
+
+- 恒春指定线程 `1a288c8b7edca2ee`：完整读取后只有 1 封来自 `zqk191202@gmail.com` 的 SENT 邮件，收件人为 `847043240@qq.com`；未见商家新回复。
+- First Tidy Home：搜索到线程 `1a2881dfcbe9254c`，仅有 1 封来自发件账户的 SENT 邮件；未见新回复，不跟进。
+- Shelf & Stow：按 `from:support@shelfandstow.com OR to:support@shelfandstow.com` 搜索无匹配结果；仍未联系。
+- 新增候选 Savvy & Sorted（https://savvyandsorted.com/）：公开客服 support@savvyandsorted.com；核验 Felt-lined Storage Basket、The Everyday Organizer Set、Clear Pantry Labels 等 SKU；3 条独立非官方 FAQ 与首封邮件草稿已准备，未联系。
+- 风险：官网已具备 FAQ；品牌法律主体、团队规模、咨询量、采购权限及付费意愿未独立核实。配送、退货与保修条款按地区/商品/渠道可能有差异；样品仅涉及 SKU 资料，不把政策写成承诺。
+- Luna Select Market 已在既有跟踪表中，不重复添加；Homnoa FAQ 已覆盖主要运输/退货问题，且店铺体量未核验；Shelfflex 商品虽有 SKU 资料，但多个重点商品显示 Sold Out，且经营品类较宽，暂不制作外联样品。
+- 本轮未发送邮件、未回复、未提交表单/WhatsApp/私信、未报价、未购买服务、未处理客户私人或订单数据，未产生费用。
+- 研究：`research/savvy-and-sorted-prospect-2026-12-25.md`；FAQ：`sales/samples/savvy-and-sorted-faq-sample.md`；草稿：`sales/savvy-and-sorted-outreach-draft.md`。
