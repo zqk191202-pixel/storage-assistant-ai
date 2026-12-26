@@ -307,3 +307,16 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - Luna Select Market 已在既有跟踪表中，不重复添加；Homnoa FAQ 已覆盖主要运输/退货问题，且店铺体量未核验；Shelfflex 商品虽有 SKU 资料，但多个重点商品显示 Sold Out，且经营品类较宽，暂不制作外联样品。
 - 本轮未发送邮件、未回复、未提交表单/WhatsApp/私信、未报价、未购买服务、未处理客户私人或订单数据，未产生费用。
 - 研究：`research/savvy-and-sorted-prospect-2026-12-25.md`；FAQ：`sales/samples/savvy-and-sorted-faq-sample.md`；草稿：`sales/savvy-and-sorted-outreach-draft.md`。
+
+
+## 2026-12-26 — 自动监测与新候选资格复核
+
+- 恒春指定线程 `1a288c8b7edca2ee`：完整读取后仅 1 封邮件，发件人为 `zqk191202@gmail.com`，收件人为 `847043240@qq.com`，标签 SENT；无商家新回复。
+- First Tidy Home：按指定邮箱搜索到线程 `1a2881dfcbe9254c`，仅有原始 SENT 邮件；无新回复，不跟进。
+- Shelf & Stow：按指定邮箱搜索无匹配往来；仍未联系。
+- 新候选复核：Stowvera（美国）有完整 FAQ/政策和储物箱 SKU，但现有 FAQ 覆盖较全面、公开客服邮箱索引脱敏、主体与实际客服需求未独立核验；列观察，不制作样品。
+- Brightnest Living Co（美国）有多类商品及客服入口，但主体、评论真实性、SKU 详细参数和政策流程未充分核验；列低优先级观察，不制作样品。
+- The Little Things：美国站商品/政策证据不足；同名南非站商品资料不可与美国站混用，暂不纳入美国/中国优先名单。
+- 本轮没有新增达到样品门槛的客户，因此没有新增 FAQ 或外联草稿。避免重复制造内容。
+- 研究文件：`research/us-prospect-review-2026-12-26.md`。
+- 本轮未发送邮件、未回复、未提交表单/WhatsApp/私信、未报价、未购买服务、未处理客户私人或订单数据，未产生费用。
