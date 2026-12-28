@@ -330,3 +330,13 @@ BranchLoom 邮件草稿：`sales/branchloomhome-outreach-draft.md`
 - 本轮新检索未发现达到六项资格标准的新增小型 DTC 收纳商家。EasyClosets 有官方安装指南及客服入口，但产品形态偏定制衣柜系统，且本轮未充分核验在售 SKU 与政策，不纳入新增名单。
 - 未新增 FAQ 或销售草稿，避免重复制造低质量材料。详细筛选见 `research/us-prospect-review-2026-12-27.md`。
 - 本轮未发送邮件/回复、未提交表单/WhatsApp/社交私信、未报价/签约/付款、未处理客户私人或订单数据，未购买服务，费用为 0。
+
+
+## 2026-12-28 — 邮件监测与公开市场复核
+
+- 恒春指定线程 `1a288c8b7edca2ee`：完整读取，messageCount=1；唯一邮件来自 `zqk191202@gmail.com`，收件人为 `847043240@qq.com`，标签 SENT；没有商家新回复。
+- First Tidy Home 线程 `1a2881dfcbe9254c`：完整读取，messageCount=1；唯一邮件来自 `zqk191202@gmail.com`，收件人为 `hello@firsttidyhome.com`，标签 SENT；没有商家新回复，不跟进。
+- Shelf & Stow：指定邮箱发件/收件搜索无结果；品牌名/域名搜索命中的 9 条邮件均为历史自动化通知（发件人 `noreply@tm.openai.com`），不是商家回复；仍未联系。
+- 本轮公开市场搜索未找到同时满足官方域名、至少 3 个在售收纳 SKU、客服入口、官方配送/退货政策和非重复 FAQ 价值的新增小型 DTC 潜客；不新增名单、不制作 FAQ/邮件草稿。
+- 研究记录：`research/monitoring-and-prospect-review-2026-12-28.md`。
+- 本轮未发送/回复邮件、未提交表单/WhatsApp/社交私信、未报价/签约/付款、未处理客户私人或订单数据、未购买服务，费用为 0。
